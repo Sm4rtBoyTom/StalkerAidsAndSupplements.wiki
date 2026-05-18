@@ -14,7 +14,7 @@
 | Stamina increase on start: **60%**|
 | Stamina decrease on end: **70%**|
 
- **Tweaked Energy Drink**
+ **Mod Energy Drink**
 
 | Energy boost buff| Fatigue reduced buff | Nourished buff| Unburdened buff|          
 | - | - | - | - |
@@ -26,7 +26,7 @@
 
 > No changes were made to: Calorie count, headache de-buff and pulsing. 
 
-**Default Values:**
+**Default Infection Risk/Affliction Values**
 
 ## Infection changes
 
@@ -34,6 +34,6 @@
 | - | - |
 | Base Infection Chance: 70% | - |
 
-**Mod Values:**
+**Mod Infection Risk/Affliction Values**
 
 ## Mod Settings
