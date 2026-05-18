@@ -11,7 +11,7 @@ Anabiotics are medical item inspired by the **S.T.A.L.K.E.R trilogy** and commun
 
 Anabiotics are an extremely rare drug, can be found in few areas across Great Bear Island and on corpses. They can be useful in very specific condition when the player needs to desperately gain HP. Optionally it can also be used to fight of cabin fever. 
 
-## Showcase
+## Showcase - video
 
 > Anabiotics need to be fully consumed in order to take effect so accidental usage in unlikely.
 
@@ -19,7 +19,7 @@ Anabiotics are an extremely rare drug, can be found in few areas across Great Be
 
 https://github.com/user-attachments/assets/4cadbde9-289d-4e1c-8d43-71fd598a2562
 
-## Further Explanation
+## Detailed Explanation
 
 Further explanation of what happens when player consumes anabiotics.
 
