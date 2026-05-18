@@ -26,13 +26,4 @@
 
 > No changes were made to: Calorie count, headache de-buff and pulsing. 
 
-## Infection changes
-
-- Infection risk Chance is now random **between 25-75%**
-
-## Infection Showcase
-
-
-
-
 ## Mod Settings
