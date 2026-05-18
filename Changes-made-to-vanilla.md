@@ -26,10 +26,14 @@
 
 > No changes were made to: Calorie count, headache de-buff and pulsing. 
 
+#### Default Values:
+
 ## Infection risk/affliction changes
 
 | Infection risk| Infection _Affliction_ |
 | - | - |
 | Base Infection Chance: 70% | - |
+
+#### Mod Values:
 
 ## ModSettings - Calorie values, vitamin-c amount
