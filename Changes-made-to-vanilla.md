@@ -26,14 +26,13 @@
 
 > No changes were made to: Calorie count, headache de-buff and pulsing. 
 
-**Default Infection Risk/Affliction Values**
-
 ## Infection changes
 
-| Infection risk| Infection _Affliction_ |
-| - | - |
-| Base Infection Chance: 70% | - |
+- Infection risk Chance is now random **between 25-75%**
 
-**Mod Infection Risk/Affliction Values**
+## Infection Showcase
+
+
+
 
 ## Mod Settings
