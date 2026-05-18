@@ -28,7 +28,7 @@
 
 #### Default Values:
 
-## Infection risk/affliction changes
+## Infection changes
 
 | Infection risk| Infection _Affliction_ |
 | - | - |
@@ -36,4 +36,4 @@
 
 #### Mod Values:
 
-## ModSettings - Calorie values, vitamin-c amount
+## Mod Settings
