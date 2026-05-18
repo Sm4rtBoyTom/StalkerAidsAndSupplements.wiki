@@ -2,4 +2,4 @@
 
 ## Infection risk/affliction changes
 
-## ModSettings
+## ModSettings - Calorie values, vitamin-c amount
