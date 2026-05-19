@@ -24,6 +24,8 @@
 | Stamina increase on start: **75%**|
 | Stamina decrease on end: **80%**|
 
+## Energy Drink Showcase - video
+
 > No changes were made to: Calorie count, headache de-buff and pulsing. 
 
 ## Infection Risk
@@ -44,6 +46,8 @@
 - Fatigue drain has been increased to `15%`.
 - Infection now required `36 hours` of rest instead of `12 hours`.
 ## Mod Settings
+
+## Infection Showcase - video
 
 - Mod Settings gives the player more freedom and customization option when playing with the mod.
 - Settings can always be reset to default.
