@@ -43,6 +43,14 @@
 - Condition drain per hour has been to lowered to `3.5%` per hour instead of `5%` per hour.
 - Fatigue drain has been increased to `15%`.
 - Infection now required `36 hours` of rest instead of `12 hours`.
+
+## Caffeine Pills
+
+- Added extra carry weight bonus
+
+> most effects can be customized via Mod Settings.
+
+
 ## Mod Settings
 
 - Mod Settings gives the player more freedom and customization option when playing with the mod.
