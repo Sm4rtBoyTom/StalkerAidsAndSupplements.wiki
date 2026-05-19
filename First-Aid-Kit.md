@@ -4,7 +4,6 @@
 - First Aid kit thrives in situations where player looses significant amount of condition and needs to heal quickly
 - In order to balance this first aid kit increases condition gradually over time.
 
-
 ## Stats
 
 
