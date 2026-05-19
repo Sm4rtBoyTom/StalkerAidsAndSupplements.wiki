@@ -1,9 +1,6 @@
 ## Introduction
 
-## Effects
-
-## Differences from Painkillers
+## Stats
 
 ## Showcase - Video
 
-## Headache remedy
