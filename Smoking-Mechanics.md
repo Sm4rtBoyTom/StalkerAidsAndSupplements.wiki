@@ -17,4 +17,13 @@ https://github.com/user-attachments/assets/3c206440-0db5-4d32-9533-6853000be7c3
 
 ## Custom Afflictions
 
-### Nicotine Boost (Buff)
+### Nicotine Boost - buff
+
+Description:
+> Nicotine from the cigarettes has increased your focus. Fatigue increases slightly slower and your feels like temperature has been slightly increased.
+
+- Nicotine boost is a buff received after smoking a cigarette.
+
+**Effects**
+
+
