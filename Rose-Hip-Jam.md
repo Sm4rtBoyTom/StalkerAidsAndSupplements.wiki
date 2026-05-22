@@ -5,7 +5,7 @@
 - It's stacked in `10 portions` by `150 calories` and `24 vitamin-c`
 - In order to craft it level 4 cooking skill is required
 
-## Showcase - Photos
+## Showcase
  
 ### Recipe
 
@@ -15,3 +15,8 @@
 > In order to make rose hip jam player needs to have at least level 4 cooking skill
 
 <img width="801" height="332" alt="image" src="https://github.com/user-attachments/assets/f3751c12-35d4-43c8-84ce-6f20feabebac" />
+
+### Video
+
+https://github.com/user-attachments/assets/d48d3d8c-8a8d-463a-82b9-ad6f3dc09dfb
+
