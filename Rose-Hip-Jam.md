@@ -5,6 +5,8 @@
 - It's stacked in `10 portions` by `150 calories` and `24 vitamin-c`
 - In order to craft it level 4 cooking skill is required
 
+> Calorie and vitamin-c values can be changed in mod settings.
+
 ## Showcase
  
 ### Recipe
