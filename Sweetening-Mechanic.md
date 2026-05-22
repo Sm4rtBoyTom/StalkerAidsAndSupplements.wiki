@@ -10,6 +10,9 @@
 - **Rose hip jam**
    - **1 portion** per use _(for teas)_
    - **2 portions** per use _(for food)_
+
+- Sugar slightly increases the amount of calories and temporarily increases maximum stamina.
+- Jam increases amount of calories and vitamin-c
 ## Currently supported foods/drinks
 
 - **Foods**
