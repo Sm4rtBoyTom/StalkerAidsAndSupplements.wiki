@@ -24,6 +24,35 @@ Description:
 
 - Nicotine boost is a buff received after smoking a cigarette.
 
-**Effects**
+**Effects:**
+
+||            
+| - |
+| Duration: **3 Hours** `(Can be changed in Mod Settings)`| 
+| Reduced Crafting Time by: **25%**| 
+| Reduced Overall Recoil by: **20-25%**| 
+| Slower fatigue increase by: **25%**| 
+| Extra body temperature: **2°C**|
+| ****Disables Shivering**** while freezing and aiming down weapons|
+
+### Nicotine Addiction - Risk
+
+Description:
+> Cigarettes taste a little too good. The positive effects of cigarettes have significantly increased.
+
+- Nicotine boost is a risk affliction received after smoking a certain amount of cigarettes in a set time window.
+- This affliction is harmless by itself, there's no negative effect on the players health
+
+- Addiction risk increases by 5% for every cigarette smoked while active
+- Addiction risk takes `7 days without smoking to cure`
+- Addiction risk boosts the effect of Nicotine boost when both afflictions are active
+
+|Addiction Risk + Nicotine boost effects|            
+| - |
+| Same as Nicotine boost plus:| 
+| Reduced Crafting Time by: **35%**| 
+| Reduced Overall Recoil by: **30-35%**| 
+| Slower fatigue increase by: **50%**| 
+| Extra body temperature: **3°C**|
 
 
