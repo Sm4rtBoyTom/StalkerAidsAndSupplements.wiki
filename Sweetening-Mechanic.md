@@ -4,12 +4,12 @@
 
 - Current sweeteners:
 
-- Sugar
- - **2 teaspoons** per use _(for teas)_
- - **5 teaspoons** per use _(for food)_
-- Rose hip jam
- - **1 portion** per use _(for teas)_
- - **2 portions** per use _(for food)_
+ - **Sugar**
+   - **2 teaspoons** per use _(for teas)_
+   - **5 teaspoons** per use _(for food)_
+- **Rose hip jam**
+   - **1 portion** per use _(for teas)_
+   - **2 portions** per use _(for food)_
 
 
 ## Compatible Drinks/Foods
