@@ -10,7 +10,7 @@
 - Fatigue Increase: 50%
 - Condition Over Time Buff duration: 6 hours
 - Condition Over Time Buff value: 1.5%
-- Alcohol Mod drunk effect 
+- Alcohol Mod drunk effect _(makes you dizzy)_
 ## Showcase
 
 https://github.com/user-attachments/assets/3ba18ee9-f940-4e4b-98d5-8cda6453da21
