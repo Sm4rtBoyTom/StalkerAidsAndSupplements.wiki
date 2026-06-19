@@ -50,7 +50,10 @@
 
 > most effects can be customized via Mod Settings.
 
+## Vitamin-C pills
 
+- Adjustable vitamin-c amount per dose
+- Adjustable amount of calories
 ## Mod Settings
 
 - Mod Settings gives the player more freedom and customization option when playing with the mod.
