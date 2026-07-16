@@ -46,7 +46,8 @@
 
 ## Caffeine Pills
 
-- Added extra carry weight bonus
+- Added extra carry weight bonus (1.5 kilograms by default)
+- Can be found in the open world
 
 > most effects can be customized via Mod Settings.
 
@@ -54,6 +55,8 @@
 
 - Adjustable vitamin-c amount per dose
 - Adjustable amount of calories
+- Can be found in the open world
+
 ## Mod Settings
 
 - Mod Settings gives the player more freedom and customization option when playing with the mod.
