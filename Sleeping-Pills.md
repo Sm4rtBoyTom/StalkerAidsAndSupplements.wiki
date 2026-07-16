@@ -7,9 +7,9 @@
 
 > Most values can be modified in Mod Settings.
 
-- Fatigue Increase: 50%
-- Condition Over Time Buff duration: 6 hours
-- Condition Over Time Buff value: 1.5%
+- Fatigue Increase: 75%
+- Condition Over Time Buff duration: 8 hours
+- Condition Over Time Buff value: 2.5%
 - Alcohol Mod drunk effect _(makes you dizzy)_
 ## Showcase
 
