@@ -7,7 +7,7 @@
 
 ## Stats
 
-- Immediate HP increase: **1.5% per dose**
+- Immediate HP increase: **2% per dose**
 - The ability to cure headache affliction 
 
 ## Showcase - Video
