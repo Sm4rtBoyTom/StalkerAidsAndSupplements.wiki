@@ -28,9 +28,12 @@ Description:
 
 ||            
 | - |
-| Duration: **3 Hours** `(Can be changed in Mod Settings)`| 
-| Reduced Crafting Time by: **25%**| 
-| Reduced Overall Recoil by: **20-25%**| 
+| Duration: **4 Hours** `(Can be changed in Mod Settings)`| 
+| Reduced Crafting Time by: **25%**|
+| Reduced Repair Time by: **25%**|
+| Reduced Break Down Time by: **25%**|
+| Reduced Carcass Harvesting Time by: **25%**|    
+| Reduced Overall Recoil by: **~25%**| 
 | Slower fatigue increase by: **25%**| 
 | Extra body temperature: **2°C**|
 | ****Disables Shivering**** while freezing and aiming down weapons|
@@ -42,10 +45,11 @@ Description:
 
 - Nicotine boost is a risk affliction received after smoking a certain amount of cigarettes in a `30 day` time window.
 - **If player smokes more than 6 cigarettes in a single day, risk triggers immediately**
-- This affliction is harmless by itself, there's no negative effect on the players health
+- This affliction is harmless by itself, there's no negative effect on players health
 
 - Addiction risk increases by `5%` for every cigarette smoked while active and decreases by `5% every day` if player did not smoke a cigarette.
-- Addiction risk takes `7 days without smoking to cure`
+- Addiction risk takes `7 days to cure` 
+ > Smoking resets this timer.
 - Addiction risk boosts the effect of Nicotine boost when both afflictions are active
 
 **Effects:**
@@ -53,8 +57,11 @@ Description:
 |Addiction Risk + Nicotine boost effects|            
 | - |
 | Same as Nicotine boost plus:| 
-| Reduced Crafting Time by: **35%**| 
-| Reduced Overall Recoil by: **30-35%**| 
+| Reduced Crafting Time by: **35%**|
+| Reduced Repair Time by: **35%**|  
+| Reduced Break Down Time by: **35%**|
+| Reduced Carcass Harvesting Time by: **35%**|  
+| Reduced Overall Recoil by: **~35%**|
 | Slower fatigue increase by: **50%**| 
 | Extra body temperature: **3°C**|
 
@@ -68,16 +75,17 @@ Description:
 
 **Effects:**
 
-|Addiction Risk|            
+|Nicotine Addiction|            
 | - |
 | | 
 | Increased Crafting Time by: **50%**| 
+| Increased Repair Time by: **50%**|
+| Increased Break Down Time by: **50%**|
+| Increased Carcass Harvesting Time by: **50%**|
 | Smoking no longer removes shivering while freezing| 
 | Faster fatigue increase by: **50%**| 
 | Lower body temperature: **-3°C**|
-| Reduced maximum sleep time to: **6 hours**|
 | Increased weapon sway|
-| Reduced sleep HP regeneration by: **15%**|
 | `25% chance` to receive insomnia affliction every `48 hours`|
 
 ### Lung Damage - Affliction
@@ -99,9 +107,8 @@ Description:
 | Weapon aiming stamina loss increased by: **50%**| 
 | Increased weapon sway by: **A Lot!**| 
 | Faster fatigue increase by: **50%**| 
-| Reduced sleep HP regeneration by: **25%**|
 | Increased Stamina drain while climbing by: **~33%**|
-| Reduced Maximum condition by: **15%**|
+| Reduced Maximum condition by: **20%**|
 
 <details>
   <summary>Spoiler - "Easter Egg!"</summary>
