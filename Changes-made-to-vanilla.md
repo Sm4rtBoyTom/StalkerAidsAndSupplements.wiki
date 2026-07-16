@@ -14,7 +14,7 @@
 | Stamina increase on start: **60%**|
 | Stamina decrease on end: **70%**|
 
- **Mod Energy Drink**
+ **Buffed Energy Drink**
 
 | Energy boost buff| Fatigue reduced buff | Nourished buff| Unburdened buff|          
 | - | - | - | - |
