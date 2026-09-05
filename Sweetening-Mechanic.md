@@ -38,6 +38,6 @@ https://github.com/user-attachments/assets/4fdc6b94-7b4f-4785-9087-2dfd6c975f10
 ## Mod Support
 
 - As of version 3.0.0 no mod is currently supported (the sweeten button will still appear but it won't give you the sweetened food item.
-- There is currently no plan to add any modded food items to the list because most of them don't find IMO. 
+- There is currently no plan to add any modded food items to the list because most of them don't fit IMO. 
 
 > Only likely candidate is Pine Needle Tea by Marcy, which will most likely be added some time in the future.
